@@ -9,10 +9,10 @@ class Cat (val name: String, var age: Int, var weight: Int) {
     }
 
 
-    fun eat(change: Int) : Boolean {
-        if(change + weight < 20)
+    fun eat(amount: Int) : Boolean {
+        if(amount + weight < 20)
         {
-            weight += change
+            weight += amount
             return true
         }
         return false
